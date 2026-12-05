@@ -9,18 +9,7 @@
 
 ## About me
 
-I'm a final-year Computer Science student at **FAST-NUCES**, interested in machine learning engineering, MLOps, DevOps and performance-oriented software development. I enjoy building systems that connect algorithms with reproducible experiments, reliable infrastructure and measurable results.
-
-## Featured engineering projects
-
-| Project | Engineering highlights |
-| :--- | :--- |
-| [**NVDA Market Intelligence**](https://github.com/rayyme6/nvda-23i0531) | End-to-end MLOps research system with model tracking, FastAPI, containerized deployment and observability. [Case study →](https://github.com/rayyme6/nvda-23i0531/blob/main/docs/portfolio.md) |
-| [**DevOps Auditing Agent**](https://github.com/rayyme6/devops-auditing-agent) | LLM-directed, read-only repository inspection with evidence-based findings and structured reports. |
-| [**Parallel K-Means**](https://github.com/rayyme6/k-means-clustering-gaps) | Collaborative C++ performance study using OpenMP, AVX2, MPI and OpenCL; reported **6.17× speedup** on the benchmark configuration. |
-| [**Merkle Review Verification**](https://github.com/rayyme6/merkle-review-verification) | SHA-256 integrity verification for nearly one million reviews; reported proof verification around **0.216 ms**. |
-| [**MLOps AI Agent**](https://github.com/rayyme6/assignment-03-mlops-agent) | Academic prototype integrating DVC, MLflow, Airflow and Kubernetes with explicit write authorization. |
-| [**Python Port Scanner**](https://github.com/rayyme6/python-port-scanner) | Packaged networking CLI for authorized testing, with IPv4/IPv6 support, structured reports and automated tests. |
+I'm a final-year Computer Science student at **FAST-NUCES** interested in ML engineering, MLOps, DevOps and high-performance software. I build projects around reproducible experiments, reliable infrastructure and measurable performance.
 
 ## Project highlights
 
@@ -29,6 +18,22 @@ I'm a final-year Computer Science student at **FAST-NUCES**, interested in machi
 </p>
 
 <sub>Figures are reported in the linked project documentation; benchmark results depend on the test configuration.</sub>
+
+## Featured projects
+
+**[NVDA Market Intelligence](https://github.com/rayyme6/nvda-23i0531)** — Flagship MLOps project
+
+A reproducible machine learning system with automated model lifecycle management, FastAPI serving, Docker and Kubernetes deployment, and Prometheus/Grafana monitoring.
+
+[Explore repository →](https://github.com/rayyme6/nvda-23i0531) · [Read the case study →](https://github.com/rayyme6/nvda-23i0531/blob/main/docs/portfolio.md)
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [DevOps Auditing Agent](https://github.com/rayyme6/devops-auditing-agent) | LLM-directed repository auditing and evidence-based reports |
+| [Parallel K-Means](https://github.com/rayyme6/k-means-clustering-gaps) | Collaborative C++ optimization with OpenMP, AVX2, MPI and OpenCL |
+| [Merkle Review Verification](https://github.com/rayyme6/merkle-review-verification) | SHA-256 data integrity; ~0.216 ms reported proof verification |
+| [MLOps AI Agent](https://github.com/rayyme6/assignment-03-mlops-agent) | Academic prototype for DVC, MLflow, Airflow and Kubernetes workflows |
+| [Python Port Scanner](https://github.com/rayyme6/python-port-scanner) | IPv4/IPv6 networking CLI for authorized testing; automated tests |
 
 ## Technical toolkit
 
@@ -48,6 +53,3 @@ I'm a final-year Computer Science student at **FAST-NUCES**, interested in machi
 
 `OpenMP` · `AVX2 SIMD` · `MPI` · `OpenCL`
 
----
-
-<p align="center"><sub>Explore my repositories for architecture, implementation, benchmarks and reproducibility instructions.</sub></p>
